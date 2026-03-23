@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VCPAndroid</string>
+    <string name="accessibility_service_description">VCP Android Node accessibility service for non-root screen interaction.</string>
+</resources>
